@@ -1,6 +1,6 @@
 {
   "skillId": "com.gitlab.gitlab-org",
-  "date": "2026-11-20",
+  "date": "2026-12-21",
   "source": {
     "url": "https://gitlab.com/gitlab-org/ai/skills.git",
     "path": [
@@ -18,8 +18,10 @@
       "skills/gitlab-mr-description",
       "skills/gitlab-pipeline-watch",
       "skills/gitlab-stacked-mrs",
+      "skills/gitlab-todo-cleanup",
       "skills/glab",
       "skills/glab-glql",
+      "skills/go-idioms",
       "skills/handoff",
       "skills/harness-builder",
       "skills/human-review",
@@ -38,6 +40,7 @@
       "skills/pushify",
       "skills/refactor",
       "skills/renovate-npm-review",
+      "skills/renovate-poetry-review",
       "skills/rewrite-in-rust",
       "skills/run-in-tmux-pane",
       "skills/rust-compile-memory",
@@ -55,6 +58,7 @@
       "skills/threat-model-create",
       "skills/threat-model-review",
       "skills/video-takeaways",
+      "skills/video-transcribe",
       "skills/write-large-file"
     ]
   }
