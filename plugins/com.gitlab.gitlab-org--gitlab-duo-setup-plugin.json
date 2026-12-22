@@ -1,0 +1,7 @@
+{
+  "pluginId": "com.gitlab.gitlab-org/gitlab-duo-setup-plugin",
+  "date": "2026-12-21",
+  "source": {
+    "url": "https://gitlab.com/gitlab-org/developer-relations/gitlab-duo-setup-plugin.git"
+  }
+}
